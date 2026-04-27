@@ -13,7 +13,7 @@ Append this object to the `projects` array (after `elberly`):
   intro:
     "My interest in somatics and embodied practices — neuroplasticity, body-based stress regulation, the way we read calm or tension in someone's body before we have words for it — and my curiosity to test Rapidata's human-feedback platform — specifically whether their 5-second mobile-crowd format could capture body-felt, pre-conscious judgments at scale rather than only the surface visual ones standard image-eval benchmarks measure — are the two threads behind this experiment. AI image generation is now used heavily by wellness, mental-health, and mindfulness apps, and I wanted to test whether the bodies in AI-generated 'calm' imagery actually transmit calm to a viewer's nervous system, or only perform the surface markers of it.\n\nI generated 18 images — three frontier image models (GPT Image, Qwen-Image-2512, HiDream-I1-Full) × six 'calm' scenarios (savasana, meditation teacher, therapist listening, post-walk, reading on a couch, sitting in a chair) — using an identical prompt scaffold across all three models. Then I ran two pairwise crowd questions on Rapidata: 'Which person looks more relaxed?' (perceived) and 'Which person makes you feel more at ease just by looking at them?' (body-felt). 1,800 votes from 192 countries on the free-tier global mobile pool. Plus a third independent measure: I scored every image myself, blind to which model produced it, on a 9-dimension somatic rubric — shoulders, jaw, eyes, neck, hands, posture, breath read, overall ease, face authenticity.\n\nGPT Image won both questions (67% perceived, 60% body-felt), and the expert rubric agreed — 4 of the 5 top-scoring images were GPT Image. But the body-felt question compressed margins, and three of the 18 pairs flipped winners between the two questions: when the visual judgment was tight, the body-felt response resolved it differently. Modest, directional support for the hypothesis that 'looks calm' and 'feels calm' aren't the same query — and a clear case that the standard image-eval criteria (photorealism, prompt alignment, aesthetic quality, anatomical correctness) leave embodied affect unmeasured.",
   period: "April 2026",
-  externalLink: { label: "Repo, writeup, & dataset (GitHub)", url: "https://github.com/<you>/embodied-affect-eval" },
+  externalLink: { label: "Repo, writeup, & dataset (GitHub)", url: "https://github.com/danielamuc/embodied-affect-eval" },
   techStack: [
     "Python 3",
     "Rapidata SDK (Compare orders)",
@@ -61,7 +61,6 @@ export const projectsSectionCopy = {
 - **`metrics`** kept to 3 entries to match the visual rhythm of Crypto Trading Bot's "At a glance" panel.
 - **`learnings`** has 6 bullets (Crypto Trading Bot has 4). Easy to trim — the bullets in priority order: 1, 3, 4 are the most distinctive; 2, 5, 6 are extras. Tell me if you want it cut.
 
-## Things to fill in before publishing
+## Optional follow-ups
 
-- `https://github.com/<you>/embodied-affect-eval` → your real repo URL once pushed
-- If you also want a video preview (you have `videoSrc` on three of the existing entries), we can record a 30-second screencap of the divergence chart or a side-by-side image comparison
+- A video preview (you have `videoSrc` on three of the existing entries) — we can record a 30-second screencap of the divergence chart or a side-by-side image comparison if you want one for this card too.

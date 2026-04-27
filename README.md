@@ -104,7 +104,7 @@ Modest, directional support for the hypothesis. See [writeup/AI-Body-Language.pd
 
 ```bash
 # Clone the repo
-git clone https://github.com/<you>/embodied-affect-eval.git
+git clone https://github.com/danielamuc/embodied-affect-eval.git
 cd embodied-affect-eval
 
 # Install deps
