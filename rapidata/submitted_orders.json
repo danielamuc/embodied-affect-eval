@@ -1,0 +1,104 @@
+{
+  "submitted_at_utc": "2026-04-27T11:59:46.268915+00:00",
+  "naive": {
+    "order_id": "ord_1HvU0ibOxcoIE5",
+    "instruction": "Which person looks more relaxed?"
+  },
+  "body_felt": {
+    "order_id": "ord_1HvUIrmzJ29GOX",
+    "instruction": "Which person makes you feel more at ease just by looking at them?"
+  },
+  "pairs": [
+    {
+      "scenario": "chair_resting",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "chair_resting",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "chair_resting",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "savasana",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "savasana",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "savasana",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "meditation_teacher",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "meditation_teacher",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "meditation_teacher",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "therapist_listening",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "therapist_listening",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "therapist_listening",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "post_walk",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "post_walk",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "post_walk",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "reading_couch",
+      "model_a": "qwen",
+      "model_b": "hidream"
+    },
+    {
+      "scenario": "reading_couch",
+      "model_a": "qwen",
+      "model_b": "gpt-image"
+    },
+    {
+      "scenario": "reading_couch",
+      "model_a": "hidream",
+      "model_b": "gpt-image"
+    }
+  ],
+  "responses_per_pair": 50
+}

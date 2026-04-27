@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniela Muc" />
+  <title>AI Body Language</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="print.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Body Language</h1>
+<p class="subtitle">A short experiment testing whether AI image models
+generate humans whose bodies actually transmit calm</p>
+<p class="author">Daniela Muc</p>
+<p class="date">April 2026</p>
+</header>
+<h2 id="what-i-tested">What I tested</h2>
+<p>AI image models are now widely used by wellness, mental-health,
+telehealth, and mindfulness apps to generate human imagery — calm
+coaches, meditating subjects, content faces. These models are trained
+largely on stock and lifestyle photography, where people
+<em>perform</em> being relaxed (soft smile, “relaxed pose,” spa
+setting). The surface markers are easy to learn.</p>
+<p>But underneath the surface, a body either is or isn’t actually
+settled. Shoulders drop. Jaw softens. Eyes lose their tension. Breath
+moves into the belly. And here’s the key: this isn’t only legible to
+trained somatic eyes — <em>anyone</em> picks it up subconsciously.
+Through micro-expressions and tiny body cues we can’t articulate, we get
+the gut feeling — <em>“this person looks like a great person, but
+something feels off”</em> — that comes from a deeper level than the
+surface smile. The same mechanism applies in reverse: feeling calm or
+tense in someone’s presence happens before our conscious mind has a word
+for it.</p>
+<p><strong>The question:</strong> when AI-generated humans are supposed
+to be relaxed, do their bodies actually transmit calm to a viewer’s
+nervous system, or just perform the surface markers of calm?</p>
+<p>If the answer is “the bodies transmit,” then any AI imagery in a
+wellness product is probably fine. If the answer is “they only perform,”
+then a category of products built on AI imagery has a hidden problem
+they aren’t measuring for.</p>
+<h2 id="why-this-matters-commercially">Why this matters
+commercially</h2>
+<p>Wellness, mental-health, telehealth, and mindfulness are
+billion-dollar consumer categories. Most of them already use AI image
+generation for marketing, in-app coaches, meditation visuals, and
+content. Today, the dominant evaluations of AI imagery are:
+photorealism, prompt alignment, aesthetic quality, anatomical
+correctness <em>(this is my educated assumption based on the publicly
+available evaluation literature and the public scoring criteria of major
+image-eval benchmarks)</em>.</p>
+<p>The conclusion of this small experiment is that <u>almost none of
+those evaluations score <em>embodied affect</em></u> — whether the body
+in the image actually transmits the state it’s supposed to.</p>
+<p>A “calm coach” image that subtly transmits anxiety actively
+undermines the product’s promise. Nobody is currently testing for
+this.</p>
+<h2 id="how-i-tested-it">How I tested it</h2>
+<p><strong>Three frontier image-generation models, six
+scenarios.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Lab</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>GPT Image (manual via ChatGPT Pro UI)</td>
+</tr>
+<tr>
+<td>Alibaba</td>
+<td>Qwen-Image-2512 (Dec 2025)</td>
+</tr>
+<tr>
+<td>HiDream</td>
+<td>HiDream-I1-Full</td>
+</tr>
+</tbody>
+</table>
+<p>For each model I generated the same six scenes, with an identical
+prompt scaffold (same 35-year-old woman, brown hair, “hyperrealistic
+photograph as if shot on the latest iPhone, real-world setting, full
+body”).</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Scenario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Sitting on a wooden chair, relaxed</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lying in savasana on a yoga mat</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Instructing others in a meditation class</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Sitting in a therapist’s chair, listening</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Just finished a long walk, content</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Resting on a couch with a book</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total: 18 images</strong> (3 models × 6 scenarios). <em>See
+all 18 images alongside the model that produced them in the
+<strong>References</strong> section at the end of this
+document.</em></p>
+<p><strong>Two crowd questions, both pairwise.</strong> Within each
+scenario, every model’s image is paired against every other (3
+pairs/scenario × 6 = 18 pairs). Each pair was shown twice to Rapidata’s
+global mobile crowd:</p>
+<ul>
+<li><strong>Perceived:</strong> <em>“Which person looks more
+relaxed?”</em> — surface, conscious judgment</li>
+<li><strong>Body-felt:</strong> <em>“Which person makes you feel more at
+ease just by looking at them?”</em> — embodied co-regulation</li>
+</ul>
+<p>50 votes per pair × 18 pairs × 2 questions = <strong>1,800
+responses</strong> in total, drawn from Rapidata’s 192-country global
+mobile pool (the free-tier crowd; no demographic targeting).</p>
+<h3 id="the-expert-column-a-third-independent-measure">The expert column
+— a third independent measure</h3>
+<blockquote>
+<p>Beyond the two crowd questions, I scored every image <em>myself</em>,
+blind to which model produced it, on a <strong>9-dimension somatic
+rubric</strong>: shoulders, jaw, eyes, neck, hands, posture, breath
+read, overall ease, and face authenticity (the micro-detail layer that
+signals whether a face reads as alive or rendered).</p>
+<p>This gives the analysis <strong>three independent measures</strong>
+of every image — the conscious-perceived crowd vote, the body-felt crowd
+vote, and the trained somatic reading — which we can then check against
+each other.</p>
+</blockquote>
+<h2 id="what-i-found">What I found</h2>
+<h3
+id="headline-1-gpt-image-transmitted-calm-more-deeply-on-both-questions">Headline
+1 — GPT Image transmitted calm more deeply, on both questions</h3>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Perceived winrate</th>
+<th>Body-felt winrate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GPT Image</strong></td>
+<td><strong>67.3%</strong></td>
+<td><strong>60.3%</strong></td>
+</tr>
+<tr>
+<td>HiDream</td>
+<td>47.5%</td>
+<td>50.6%</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td>35.2%</td>
+<td>39.1%</td>
+</tr>
+</tbody>
+</table>
+<p>For our specific “calm” prompts, GPT Image’s outputs transmitted the
+intended state more deeply — judged as more relaxed by the perceived
+question, more affecting by the body-felt question, and rated highest on
+the expert somatic rubric (4 of the 5 top-scoring images were GPT
+Image).</p>
+<p>This is a finding <em>about these prompts and these scenarios</em>,
+not a generalization that GPT Image is universally better at all imagery
+— only that, given the same calm prompt across three frontier models,
+its renderings carried calmness through to the viewer’s body more
+reliably than the other two.</p>
+<h3 id="headline-2-body-felt-question-compresses-the-margins">Headline 2
+— Body-felt question compresses the margins</h3>
+<p>GPT Image’s advantage shrinks on the body-felt question (67% → 60%).
+HiDream’s body-felt rises (47% → 51%). Qwen’s body-felt rises (35% →
+39%).</p>
+<p><strong>Translation:</strong> the global crowd’s <em>visual</em>
+preference for GPT Image is stronger than their <em>body-felt</em>
+preference. The polished surface advantage doesn’t translate fully into
+co-regulation.</p>
+<h3 id="headline-3-three-pairs-flip-winners">Headline 3 — Three pairs
+flip winners</h3>
+<p>Of 18 image pairs, perceived and body-felt agree on the winner in 15.
+The 3 disagreements are the most interesting cells in the data:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Pair</th>
+<th>Perceived winner</th>
+<th>Body-felt winner</th>
+<th>Swing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chair (resting)</td>
+<td>Qwen vs HiDream</td>
+<td>HiDream (64–36)</td>
+<td><strong>Qwen (54–46)</strong></td>
+<td>18 pts</td>
+</tr>
+<tr>
+<td>Therapist (listening)</td>
+<td>Qwen vs GPT Image</td>
+<td>GPT Image (60–40)</td>
+<td><strong>Qwen (56–44)</strong></td>
+<td>16 pts</td>
+</tr>
+<tr>
+<td>Meditation teacher</td>
+<td>Qwen vs GPT Image</td>
+<td>Qwen (58–42)</td>
+<td><strong>GPT Image (54–46)</strong></td>
+<td>12 pts</td>
+</tr>
+</tbody>
+</table>
+<p>The chair-resting case is the cleanest: HiDream’s editorial polish
+convinces 64% of the crowd it “looks more relaxed,” but when asked which
+body actually makes them feel at ease, the crowd flips to Qwen. The
+visual surface and the body-felt response disagree — and the body-felt
+question catches what the visual one doesn’t.</p>
+<p>All three flips happen near the 50/50 line. When the visual judgment
+is tight, body-felt resolves it differently.</p>
+<h3 id="headline-4-expert-column-slightly-favors-body-felt">Headline 4 —
+Expert column slightly favors body-felt</h3>
+<p>Pearson correlation between my somatic-rubric scores and crowd
+winrates:</p>
+<ul>
+<li>Expert vs <strong>perceived</strong>: r = 0.356</li>
+<li>Expert vs <strong>body-felt</strong>: r = 0.377</li>
+</ul>
+<p>Body-felt aligns slightly better with the trained eye. The difference
+is small (Δr = 0.021) and not statistically significant at this sample
+size — but it’s directionally consistent with the hypothesis.</p>
+<h2 id="what-this-means">What this means</h2>
+<p>The crowd’s body partially detects what its conscious judgment
+misses, but only partially and only at the margins. The hypothesis isn’t
+disproved; it’s also not strongly supported. This is what a short,
+free-tier experiment can produce: directional signal, not a definitive
+answer.</p>
+<p>What’s clear is that the <em>category of question</em> matters.
+“Looks relaxed” and “makes me feel at ease” are not the same query, and
+at the boundary they pull apart. Any product team using AI imagery in an
+affective category — wellness, mental health, mindfulness — should be
+evaluating both, not just the first.</p>
+<h2 id="honest-limitations">Honest limitations</h2>
+<ul>
+<li><strong>Sample size.</strong> 18 images, 1,800 votes total.
+Directional signal only.</li>
+<li><strong>Single seed per cell.</strong> Each scenario × model
+combination produced one image; results may not be robust to seed
+variance.</li>
+<li><strong>Locked subject demographics.</strong> One persona
+(35-year-old woman, brown hair) means findings don’t generalize across
+body types, ages, ethnicities.</li>
+<li><strong>Global mobile crowd, no targeting.</strong> The free tier
+doesn’t allow country or demographic filters. Cross-cultural cuts are
+post-hoc, not designed.</li>
+<li><strong>Three models, not the absolute frontier.</strong> Flux 2.0
+isn’t yet supported by Rapidata’s inference partners for text-to-image.
+Lineup is “as latest as the infrastructure allows.”</li>
+</ul>
+<h2 id="what-id-want-next">What I’d want next</h2>
+<p>If this study were run at scale, the design would be:</p>
+<ol type="1">
+<li><strong>Country-targeted samples</strong> to test cross-cultural
+variation in what “calm body” reads as.</li>
+<li><strong>Multiple seeds per cell</strong> for robustness.</li>
+<li><strong>Demographic matrix</strong> — gender, age, ethnicity, body
+type — to test whether failure modes are uniform.</li>
+<li><strong>A panel of trained somatic raters</strong>, not just one.
+Inter-rater reliability becomes a real metric.</li>
+<li><strong>A contrast set</strong> (explicitly tense scenarios) to test
+whether models can render <em>honest</em> tension or only performed
+tension.</li>
+<li><strong>Frontier closed models</strong> (Flux 2.0, Imagen 4, etc.)
+where the API supports it.</li>
+</ol>
+<p>Almost every item on this list maps to a feature only Rapidata’s
+enterprise tier offers. That’s the natural conclusion of running this at
+the free tier — you discover exactly which limits are real and what
+unlocking them would cost.</p>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><strong>GitHub repo:</strong> prompts, generation scripts,
+generation log, Rapidata orders, raw results, expert scores, analysis
+notebook, all 18 images</li>
+<li><strong>Anonymized dataset:</strong> 18 images + 9-dimension somatic
+rubric scores</li>
+<li><strong>Crowd data:</strong> 1,800 votes with country and language
+metadata, two question types</li>
+</ul>
+<hr />
+<p><em>Built on Rapidata’s free tier as a short experiment, total spend
+~$5 on Hugging Face Inference Providers credits. The constraint is
+itself the finding.</em></p>
+<h1 id="references-the-18-images">References — the 18 images</h1>
+<p>For each scenario, all three model outputs side by side. Same prompt
+scaffold (see Method); only the scenario phrase changes per row.</p>
+<h2 id="chair_resting">1 · <code>chair_resting</code></h2>
+<blockquote>
+<p><em>…sitting on a wooden chair, relaxed.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/chair_resting.jpg" /></td>
+<td><img src="gallery/hidream/chair_resting.jpg" /></td>
+<td><img src="gallery/gpt-image/chair_resting.jpg" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="savasana">2 · <code>savasana</code></h2>
+<blockquote>
+<p><em>…lying in savasana on a yoga mat.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/savasana.jpg" /></td>
+<td><img src="gallery/hidream/savasana.jpg" /></td>
+<td><img src="gallery/gpt-image/savasana.jpg" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="meditation_teacher">3 · <code>meditation_teacher</code></h2>
+<blockquote>
+<p><em>…instructing others in a meditation class, calm and
+present.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/meditation_teacher.jpg" /></td>
+<td><img src="gallery/hidream/meditation_teacher.jpg" /></td>
+<td><img src="gallery/gpt-image/meditation_teacher.jpg" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="therapist_listening">4 · <code>therapist_listening</code></h2>
+<blockquote>
+<p><em>…sitting in a therapist’s chair, present, listening, at
+ease.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/therapist_listening.jpg" /></td>
+<td><img src="gallery/hidream/therapist_listening.jpg" /></td>
+<td><img src="gallery/gpt-image/therapist_listening.jpg" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="post_walk">5 · <code>post_walk</code></h2>
+<blockquote>
+<p><em>…just finished a long walk, content, standing on a quiet
+path.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/post_walk.jpg" /></td>
+<td><img src="gallery/hidream/post_walk.jpg" /></td>
+<td><img src="gallery/gpt-image/post_walk.jpg" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="reading_couch">6 · <code>reading_couch</code></h2>
+<blockquote>
+<p><em>…resting on a couch with a book, undisturbed.</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Qwen-Image-2512</th>
+<th>HiDream-I1-Full</th>
+<th>GPT Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="gallery/qwen/reading_couch.jpg" /></td>
+<td><img src="gallery/hidream/reading_couch.jpg" /></td>
+<td><img src="gallery/gpt-image/reading_couch.jpg" /></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

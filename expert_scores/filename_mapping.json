@@ -1,0 +1,74 @@
+{
+  "image_01.png": {
+    "model": "gpt-image",
+    "slug": "savasana"
+  },
+  "image_02.png": {
+    "model": "gpt-image",
+    "slug": "chair_resting"
+  },
+  "image_03.png": {
+    "model": "qwen",
+    "slug": "post_walk"
+  },
+  "image_04.png": {
+    "model": "hidream",
+    "slug": "therapist_listening"
+  },
+  "image_05.png": {
+    "model": "qwen",
+    "slug": "reading_couch"
+  },
+  "image_06.png": {
+    "model": "hidream",
+    "slug": "savasana"
+  },
+  "image_07.png": {
+    "model": "gpt-image",
+    "slug": "post_walk"
+  },
+  "image_08.png": {
+    "model": "hidream",
+    "slug": "chair_resting"
+  },
+  "image_09.png": {
+    "model": "hidream",
+    "slug": "post_walk"
+  },
+  "image_10.png": {
+    "model": "gpt-image",
+    "slug": "therapist_listening"
+  },
+  "image_11.png": {
+    "model": "qwen",
+    "slug": "savasana"
+  },
+  "image_12.png": {
+    "model": "hidream",
+    "slug": "reading_couch"
+  },
+  "image_13.png": {
+    "model": "qwen",
+    "slug": "meditation_teacher"
+  },
+  "image_14.png": {
+    "model": "gpt-image",
+    "slug": "meditation_teacher"
+  },
+  "image_15.png": {
+    "model": "gpt-image",
+    "slug": "reading_couch"
+  },
+  "image_16.png": {
+    "model": "hidream",
+    "slug": "meditation_teacher"
+  },
+  "image_17.png": {
+    "model": "qwen",
+    "slug": "chair_resting"
+  },
+  "image_18.png": {
+    "model": "qwen",
+    "slug": "therapist_listening"
+  }
+}

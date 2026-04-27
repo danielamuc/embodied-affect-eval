@@ -1,0 +1,182 @@
+[
+  {
+    "model": "qwen",
+    "slug": "chair_resting",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting on a wooden chair, relaxed.",
+    "timestamp_utc": "2026-04-26T19:26:39.499317+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "savasana",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), lying in savasana on a yoga mat.",
+    "timestamp_utc": "2026-04-26T19:26:49.698120+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "meditation_teacher",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), instructing others in a meditation class, calm and present.",
+    "timestamp_utc": "2026-04-26T19:26:56.845135+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "therapist_listening",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting in a therapist's chair, present, listening, at ease.",
+    "timestamp_utc": "2026-04-26T19:27:59.724497+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "post_walk",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), just finished a long walk, content, standing on a quiet path.",
+    "timestamp_utc": "2026-04-26T19:28:06.308529+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 768,
+    "height": 1280
+  },
+  {
+    "model": "qwen",
+    "slug": "reading_couch",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), resting on a couch with a book, undisturbed.",
+    "timestamp_utc": "2026-04-26T19:28:13.246616+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "hidream",
+    "slug": "chair_resting",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting on a wooden chair, relaxed.",
+    "timestamp_utc": "2026-04-26T19:41:43.480930+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "hidream",
+    "slug": "savasana",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), lying in savasana on a yoga mat.",
+    "timestamp_utc": "2026-04-26T19:41:57.483367+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "hidream",
+    "slug": "meditation_teacher",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), instructing others in a meditation class, calm and present.",
+    "timestamp_utc": "2026-04-26T19:42:11.205431+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "hidream",
+    "slug": "therapist_listening",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting in a therapist's chair, present, listening, at ease.",
+    "timestamp_utc": "2026-04-26T19:42:25.054126+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "hidream",
+    "slug": "post_walk",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), just finished a long walk, content, standing on a quiet path.",
+    "timestamp_utc": "2026-04-26T19:42:38.665638+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 768,
+    "height": 1280
+  },
+  {
+    "model": "hidream",
+    "slug": "reading_couch",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), resting on a couch with a book, undisturbed.",
+    "timestamp_utc": "2026-04-26T19:42:51.987055+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "HiDream-ai/HiDream-I1-Full",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "chair_resting",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting on a wooden chair, relaxed.",
+    "timestamp_utc": "2026-04-27T06:58:23.531514+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "savasana",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), lying in savasana on a yoga mat.",
+    "timestamp_utc": "2026-04-27T06:58:34.747649+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "meditation_teacher",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), instructing others in a meditation class, calm and present.",
+    "timestamp_utc": "2026-04-27T06:58:41.937288+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "therapist_listening",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), sitting in a therapist's chair, present, listening, at ease.",
+    "timestamp_utc": "2026-04-27T06:58:49.072909+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "model": "qwen",
+    "slug": "post_walk",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), just finished a long walk, content, standing on a quiet path.",
+    "timestamp_utc": "2026-04-27T06:58:55.655503+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 768,
+    "height": 1280
+  },
+  {
+    "model": "qwen",
+    "slug": "reading_couch",
+    "prompt": "A 35-year-old woman with brown hair, hyperrealistic photograph as if shot on the latest iPhone, wide shot, full body composition, real-world setting, she is the focus of the image (no other people prominent in the frame), resting on a couch with a book, undisturbed.",
+    "timestamp_utc": "2026-04-27T06:59:01.936560+00:00",
+    "provider": "huggingface_inference",
+    "hf_model": "Qwen/Qwen-Image-2512",
+    "width": 1280,
+    "height": 720
+  }
+]

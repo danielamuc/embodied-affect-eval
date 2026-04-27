@@ -1,0 +1,10 @@
+rapidata
+fal-client
+huggingface_hub
+google-genai
+python-dotenv
+pandas
+matplotlib
+jupyter
+requests
+pillow
