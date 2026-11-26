@@ -161,6 +161,6 @@ pandoc writeup/AI-Body-Language.md -o writeup/AI-Body-Language.html --standalone
 
 ## Built by
 
-[Daniela Muc](https://personal-website-nine-azure-95.vercel.app/) — somatic-trained PM at the ETH MAS in AI & Digital Technology. Built as proof-of-work for Rapidata.ai outreach (April 2026).
+[Daniela Muc](https://danielamuc.com/) — somatic-trained PM at the ETH MAS in AI & Digital Technology. Built as proof-of-work for Rapidata.ai outreach (April 2026).
 
 The constraint of the free tier *is* the finding.
